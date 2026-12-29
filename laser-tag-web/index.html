@@ -710,21 +710,8 @@
       --tp-blade-unit-foreground-color: hsl(0, 0%, 70%);
     }
   </style>
-  <!-- Matomo -->
-  <script>
-    var _paq = window._paq = window._paq || [];
-    /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
-    _paq.push(['trackPageView']);
-    _paq.push(['enableLinkTracking']);
-    (function() {
-      var u="//metrics.localheist.com/";
-      _paq.push(['setTrackerUrl', u+'matomo.php']);
-      _paq.push(['setSiteId', '5']);
-      var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
-      g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
-    })();
-  </script>
-  <!-- End Matomo Code -->
+  <!-- Analytics: the script shared by leonfedotov.com and its demos -->
+  <script async src="https://leonfedotov.com/js/analytics.js" data-site="5"></script>
 </head>
 <body>
   <!-- Hidden video element for camera feed -->
@@ -1286,5 +1273,6 @@
 
   <!-- Main application -->
   <script type="module" src="/src/main.js"></script>
+  <noscript><p><img referrerpolicy="no-referrer-when-downgrade" src="https://metrics.localheist.com/matomo.php?idsite=5&amp;rec=1&amp;bots=1&amp;dimension1=noscript" style="border:0;" alt="" /></p></noscript>
 </body>
 </html>
